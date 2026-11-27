@@ -14,7 +14,7 @@ A Java and JavaFX desktop application for booking Caribbean cruises, featuring i
 
 ## Features
 
-* **Ship Selection & Interactive Previews:** Choose from four ships—*S.S. Abstraction* ($200/night), *S.S. Polymorphism* ($275/night), *S.S. Encapsulation* ($350/night), and *S.S. Inheritance* ($425/night)—with dynamic exterior and deck-layout thumbnails loaded from local assets. Clicking either thumbnail opens an enlarged preview window.
+* **Ship Selection & Interactive Previews:** Choose from four ships (*S.S. Abstraction* at $200/night, *S.S. Polymorphism* at $275/night, *S.S. Encapsulation* at $350/night, and *S.S. Inheritance* at $425/night) with dynamic exterior and deck-layout thumbnails loaded from local assets. Clicking either thumbnail opens an enlarged preview window.
 * **Real-Time Date Validation:** Uses JavaFX `DatePicker` controls and `java.time.LocalDate` epoch-day arithmetic to compute trip duration and flag invalid date ranges if the arrival date precedes departure.
 * **Activity Add-Ons & Party Sizing:** Supports up to 4 passengers and 5 optional excursions (Snorkeling, Rock Climbing, Kayaking, Zip Line, and Scuba Diving) at $50 per person per activity.
 * **Dynamic Cost Calculation:** Computes total trip cost on submission using `(shipRate × nights × passengers) + (activities × $50 × passengers)` and displays formatted confirmation feedback alongside passenger contact entry.
