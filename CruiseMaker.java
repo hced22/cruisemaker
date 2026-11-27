@@ -23,8 +23,7 @@ import java.io.FileInputStream;
 /**
  * JavaFX desktop application for booking Caribbean cruises.
  * Supports ship selection with interactive image/deck previews, date
- * validation,
- * activity add-ons, and automated trip cost calculation.
+ * validation, activity add-ons, and automated trip cost calculation.
  */
 
 public class CruiseMaker extends Application {
